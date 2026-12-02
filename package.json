@@ -1,0 +1,13 @@
+{
+  "name": "mahjong-skor",
+  "version": "0.1.0",
+  "description": "Kalkulator skor & pencatat sesi Mahjong (gaya Hong Kong) tanpa dependensi. Mahjong score calculator and session tracker.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["mahjong", "majiang", "score", "calculator", "fan", "indonesia"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
