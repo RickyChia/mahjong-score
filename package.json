@@ -5,9 +5,31 @@
   "type": "module",
   "main": "src/index.js",
   "exports": "./src/index.js",
-  "files": ["src"],
-  "scripts": { "test": "node --test" },
-  "keywords": ["mahjong", "majiang", "score", "calculator", "fan", "indonesia"],
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mahjong",
+    "majiang",
+    "score",
+    "calculator",
+    "fan",
+    "indonesia"
+  ],
   "license": "MIT",
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RickyChia/mahjong-score.git"
+  },
+  "homepage": "https://github.com/RickyChia/mahjong-score#readme",
+  "bugs": {
+    "url": "https://github.com/RickyChia/mahjong-score/issues"
+  },
+  "author": "Ricky (kybost)"
 }
